@@ -9,3 +9,6 @@ Desktop.ini
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Local notes for AI agents
+AGENTS.md
