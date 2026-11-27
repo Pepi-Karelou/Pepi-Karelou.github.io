@@ -76,7 +76,7 @@ section[id] { scroll-margin-top: 5rem; }
 .hero-side { max-width: 30ch; margin: 0; }
 .hero-left { grid-area: left; justify-self: end; }
 .hero-right { grid-area: right; justify-self: start; }
-.hero-art { grid-area: art; width: min(300px, 70vw); rotate: -3deg; }
+.hero-art { grid-area: art; width: min(320px, 78vw); rotate: -3deg; }
 
 /* Stamp frame with scalloped edge */
 .stamp {
@@ -99,8 +99,6 @@ section[id] { scroll-margin-top: 5rem; }
   background: var(--paper);
   color: var(--wine);
 }
-.art .line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-.art .dashed { stroke-dasharray: 3 7; }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin-top: 1.2rem; }
