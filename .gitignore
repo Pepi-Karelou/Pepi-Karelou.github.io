@@ -1,0 +1,11 @@
+# Private source material (CV etc.) - never publish
+data/
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# Local Claude Code settings
+.claude/settings.local.json
